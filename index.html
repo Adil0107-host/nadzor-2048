@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>НАДЗОР / Control Grid</title>
+  <link rel="stylesheet" href="./style.css">
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+
+</head>
+<body>
+  <div class="app">
+    <header class="top">
+      <div class="title">НАДЗОР / Control Grid</div>
+      <div class="meta" id="meta">Сессия</div>
+    </header>
+
+    <main>
+      <div class="board" id="board"></div>
+
+      <div class="stats">
+        <div>Ходы: <span id="moves">0</span></div>
+        <div>Макс. уровень: <span id="maxlvl">0</span></div>
+        <div>Тупики: <span id="blocked">0</span></div>
+      </div>
+
+      <div class="actions">
+        <button id="newgame">Новая сессия</button>
+        <button id="correction" disabled>Корректировка</button>
+      </div>
+
+      <div class="hint" id="hint"></div>
+    </main>
+  </div>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
+
